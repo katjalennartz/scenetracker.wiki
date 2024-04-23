@@ -32,5 +32,27 @@ Einstellungen:
 
 ## Variablen
 
+| Template  | Stelle           | Variable (bzw. hinzufügungen) |
+| --------- | ---------------- | ----------------------- |
+| newreply  | vor {$posticons} | {$scenetrackeredit}     |
+| editpost  | vor {$posticons} | {$scenetrackeredit}     |
+| newthread | vor {$posticons} | {$scenetrackeredit}     |
+| showthread    | hinter {$thread['subject']} | {$scenetracker_showthread} |
+| forumdisplay_thread | hinter {$thread['multipage']}</span> | {$scenetrackerforumdisplay} |
+| index | hinter {$header} | {$scenetracker_index_reminder} |
+| index | vor {$footer} | {$scenetracker_index_main} |
+| member_profile | nach {$avatar} | `</td></tr><tr><td colspan="2">{$scenetracker_profil}</td>` |
+| usercp_nav_misc | nach `<tbody style="{$collapsed['usercpmisc_e']}" id="usercpmisc_e">`| `<tr><td class="trow1 smalltext"><a href="usercp.php?action=scenetracker">Szenentracker</a></td></tr>` |
+| calendar_weekrow_thismonth | nach {$day_events}| {$scene_ouput}{$birthday_ouput} |
+
+## Wichtige Änderung für Kalender  
+Patch aus dem Upload importieren und aktivieren.  
+**oder** 
+calendar.php:    
+suchen nach.   
+`eval("\$day_bits .= \"".$templates->get("calendar_weekrow_thismonth")."\";");`.   
+darüber einfügen    
+`$plugins->run_hooks("calendar_weekview_day");`
+
 ## Templates
 
