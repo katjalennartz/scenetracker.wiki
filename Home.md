@@ -1,19 +1,30 @@
 Wiki WIP 
 
-Dieses Plugin ist ein Szenentracker für RPGs. Damit könnt ihr direkt beim Thread erstellen Teilnehmer, Ort und Datum, sowie auch eine Triggerwarnung eingeben. Die Szenen werden im Profil automatisch nach Datum sortiert angezeigt und können im Benutzer CP verwaltet werden. Es gibt verschiedene Benachrichtigungseinstellungen.
+Dieses Plugin ist ein Szenentracker für RPGs. 
+Beim erstellen einer Szene können Teilnehmer, Ort und Datum, sowie Zeit (feste Uhrzeit oder Texteingabe) hinzugefügt werden, sowie eine zusätzliche Triggerwarnung. 
+Die Szenen werden im Profil angezeigt und dort nach Datum sortiert ausgegeben. Szenen werden auf dem Index angezeigt, wenn der User das wünscht. Hier kann pro Szene eingestellt werden, ob die Szene immer angezeigt wird, wenn jemand anders als der User selbst gepostet hat, oder wenn ein bestimmter User gepostet hat. 
+
+Im UserCP kann der User sich alle Szenen anzeigen lassen und sie filtern (Bestimmter Charakter - Dran? Beides, Ja oder Nein - Geschlossen? Ja oder nein). 
+
+Szenen können in einem Minikalender im Footer (oder Header, dann sind Änderungen in den Templates nötig) oder/und im Kalender angezeigt werden . User können bestimmen, welche Szenen sie angezeigt bekommen. Die des Charakters mit dem sie online sind, die von allen eigenen Charakteren oder die von allen Charakteren des Forums. 
 
 ## ACP
 Einstellungen: 
-* Accountswitcher? - Ist der Accountswitcher installiert
-* Indexanzeige? - Sollen die Szene auf Wunsch des Users auf dem Index angezeigt werden können?
-* Thema erledigt/unerledigt - Ist das Thema erledigt/unerledigt Plugin installiert und wird zum kennzeichnen von erledigten Szenen genutzt?
-* My Alerts? - Sollen Charaktere per MyAlerts (Plugin muss installiert sein) informiert werden?
-* Ingame - ID des Ingames
-* Archiv - ID des Archivs
-* Geburtstagsfeld für Kalendar (Auswahl aus: ausschalten, Standard, Profilfeld, Steckbrief im Profil) 
-* Geburtstagsfeld ID? - Wenn der Geburtstags über ein Profilfeld angegeben wird, bitte hier die ID(ohne fid) eingeben, oder den Namen des Steckbrieffelds.
-* Erinnerung - Sollen Charaktere auf dem Index darauf aufmerksam gemacht werden, wenn sie jemanden in einer Szene länger als X Tage warten lassen? 0 wenn nicht 
-* Ingame Zeitraum - Bitte Ingamezeitraum eingeben - Monat und Jahr.
-* Ingame Zeitraum 1. Tag - Gib hier den ersten Tag eures Ingamezeitraums an. z.B. 1 oder 15. 
-* Ingame Zeitraum letzter Tag
-Gib hier den letzte Tag eures Ingamezeitraums an. z.B. 15 oder 30.
+* Ob der Accountswitcher benutzt wird oder nicht
+* Ob das Thema erledigt/unerledigt benutzt wird. (wenn ja aktiviert, wird beim schließen das Thema auch als erledigt markiert)
+* Indexanzeige - Werden die Szenen auf dem Index angezeigt?
+* Ob MyAlerts benutzt werden soll um den Benutzer über neue Szenen/Antworten zu informieren.
+* Ob eine Private Nachricht verschickt werden soll um den Benutzer über neue Szenen/Antworten zu informieren.
+* Ingame - Die ID des Ingames
+* ID des Archivs.
+* Geburtsfeld für Kalender. Standard, Profilfeld ( Wichtig (Format dd.mm.YYYY) ) oder Feld des 'Steckbrief im UCP Plugin'
+* Geburtstagsfeld ID? Angabe der Profilfelds-ID oder der Bezeichnung für das Feld im 'Steckbrief im UCP Plugin'
+* Erinnerung: Soll und wenn ja, nach wie vielen Tagen soll der User eine Erinnerung angezeigt bekommen?
+* Ingame Zeitaum. Format: 2024-04, 2024-06, 2024-07
+* Ingame Zeitraum 1. Tag: Datum des 1. Tags
+* Ingame Zeitraum letzter Tag: Datum des letzter Tags
+* ausgeschlossene Foren
+* Kalender Szenen Ansicht - Alle Szenen: Dürfen Mitglieder auswählen das die Szenen von allen Charakteren angezeigt werden?
+* Kalender Szenen Ansicht - Alle eigenen Szenen: Dürfen Mitglieder auswählen das die Szenen von allen eigenen (verbundenen) Charakteren angezeigt werden?
+* Kalender Szenen Ansicht - Szenen des Charaktes: Dürfen Mitglieder auswählen das die Szenen nur von dem Charakter angezeigt werden, mit dem man online ist?
+* Angabe Tageszeit: Soll das Datum für eine Szene mit fester Zeit (Datum + Zeit z.B. 24.02.01 - 11:00) oder mit offener Zeit, als Textfenster (z.B. Mittags) angegeben werden?
