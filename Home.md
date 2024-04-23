@@ -47,7 +47,7 @@ Einstellungen:
 
 ## Wichtige Änderung für Kalender  
 Patch aus dem Upload importieren und aktivieren.  
-**oder** 
+**oder**   
 calendar.php:    
 suchen nach.   
 `eval("\$day_bits .= \"".$templates->get("calendar_weekrow_thismonth")."\";");`.   
