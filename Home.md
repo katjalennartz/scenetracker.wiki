@@ -1,5 +1,5 @@
-Wiki WIP 
-#Beschreibung
+Wiki WIP   
+# Beschreibung
 
 Dieses Plugin ist ein Szenentracker für RPGs. 
 Beim erstellen einer Szene können Teilnehmer, Ort und Datum, sowie Zeit (feste Uhrzeit oder Texteingabe) hinzugefügt werden, sowie eine zusätzliche Triggerwarnung. 
