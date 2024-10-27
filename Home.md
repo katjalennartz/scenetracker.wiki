@@ -1,4 +1,5 @@
-**Wiki WIP** 
+**Achtung** 
+Das Wiki ist gerade im Aufbau und bezieht sich auf die Version 1.0.10 die noch nicht online ist.
 
 # Hinweis
 Achtung ab der neusten Version 1.0.10 (noch nicht online) muss das RPG Modul von Lara installiert sein.  
