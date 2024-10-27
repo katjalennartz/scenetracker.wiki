@@ -7,28 +7,8 @@ Die Szenen werden im Profil angezeigt und dort nach Ingame-Datum sortiert ausgeg
 
 Im UserCP kann der User sich alle Szenen anzeigen lassen und sie filtern (Bestimmter Charakter - Dran? Beides, Ja oder Nein - Geschlossen? Ja oder nein). Außerdem kann man sich die Szenen auch nach einem Spieler filtern lassen. 
 
-Szenen können in einem Minikalender im Footer (oder Header, dann sind Änderungen in den Templates nötig) oder/und im Kalender angezeigt werden . User können bestimmen, welche Szenen sie angezeigt bekommen. Die des Charakters mit dem sie online sind, die von allen eigenen Charakteren oder die von allen Charakteren des Forums. 
+Szenen können in einem Minikalender im Footer (oder Header, dann sind Änderungen in den Templates nötig) oder/und im Kalender angezeigt werden. User können bestimmen, welche Szenen sie angezeigt bekommen. Die des Charakters mit dem sie online sind, die von allen eigenen Charakteren oder die von allen Charakteren des Forums. 
 
-## ACP
-Einstellungen: 
-* Ob der Accountswitcher benutzt wird oder nicht
-* Ob das Thema erledigt/unerledigt benutzt wird. (wenn ja aktiviert, wird beim schließen das Thema auch als erledigt markiert)
-* Indexanzeige - Werden die Szenen auf dem Index angezeigt?
-* Ob MyAlerts benutzt werden soll um den Benutzer über neue Szenen/Antworten zu informieren.
-* Ob eine Private Nachricht verschickt werden soll um den Benutzer über neue Szenen/Antworten zu informieren.
-* Ingame - Die ID des Ingames
-* ID des Archivs.
-* Geburtsfeld für Kalender. Standard, Profilfeld ( Wichtig (Format dd.mm.YYYY) ) oder Feld des 'Steckbrief im UCP Plugin'
-* Geburtstagsfeld ID? Angabe der Profilfelds-ID oder der Bezeichnung für das Feld im 'Steckbrief im UCP Plugin'
-* Erinnerung: Soll und wenn ja, nach wie vielen Tagen soll der User eine Erinnerung angezeigt bekommen?
-* Ingame Zeitaum. Format: 2024-04, 2024-06, 2024-07
-* Ingame Zeitraum 1. Tag: Datum des 1. Tags
-* Ingame Zeitraum letzter Tag: Datum des letzter Tags
-* ausgeschlossene Foren
-* Kalender Szenen Ansicht - Alle Szenen: Dürfen Mitglieder auswählen das die Szenen von allen Charakteren angezeigt werden?
-* Kalender Szenen Ansicht - Alle eigenen Szenen: Dürfen Mitglieder auswählen das die Szenen von allen eigenen (verbundenen) Charakteren angezeigt werden?
-* Kalender Szenen Ansicht - Szenen des Charaktes: Dürfen Mitglieder auswählen das die Szenen nur von dem Charakter angezeigt werden, mit dem man online ist?
-* Angabe Tageszeit: Soll das Datum für eine Szene mit fester Zeit (Datum + Zeit z.B. 24.02.01 - 11:00) oder mit offener Zeit, als Textfenster (z.B. Mittags) angegeben werden?
 
 ## Variablen
 
