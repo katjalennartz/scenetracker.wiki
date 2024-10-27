@@ -1,4 +1,8 @@
-Wiki WIP   
+**Wiki WIP ** 
+# Hinweis
+Achtung ab der neusten Version 1.0.10 (noch nicht online) muss das RPG Modul von Lara muss installiert sein.  
+[Zum Download](https://github.com/little-evil-genius/rpgstuff_modul)  
+
 # Beschreibung
 
 Dieses Plugin ist ein Szenentracker für RPGs. 
