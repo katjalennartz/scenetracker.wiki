@@ -1,2 +1,5 @@
-## Einstellungen der User
+## Benachrichtigungseinstellungen der User
 
+## Filteroptionen
+
+## Szenenansicht
