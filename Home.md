@@ -30,6 +30,8 @@ Szenen können in einem Minikalender im Footer (oder Header, dann sind Änderung
 | member_profile | nach {$avatar} | `</td></tr><tr><td colspan="2">{$scenetracker_profil}</td>` |
 | usercp_nav_misc | nach `<tbody style="{$collapsed['usercpmisc_e']}" id="usercpmisc_e">`| `<tr><td class="trow1 smalltext"><a href="usercp.php?action=scenetracker">Szenentracker</a></td></tr>` |
 | calendar_weekrow_thismonth | nach {$day_events}| {$scene_ouput}{$birthday_ouput} |
+| search_results_threads_thread | optional einzufügen| {$sceneinfos} |
+
 
 ## Wichtige Änderung für Kalender  
 Patch aus dem Upload importieren und aktivieren.  
