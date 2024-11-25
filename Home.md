@@ -481,13 +481,11 @@ darüber einfügen
 ```
 
 ```
-  $templates[] = array(
     "title" => 'scenetracker_calendar',
     "template" => <div class="calendar-container">{$scenetracker_calendar}</div>
 ```
 
 ```
-  $templates[] = array(
     "title" => 'scenetracker_ucp_filterscenes',
     "template" => <div class="scene_ucp scenefilteroptions">
           <h2>Filteroptions</h2>
@@ -526,7 +524,6 @@ darüber einfügen
 ```
 
 ```
-  $templates[] = array(
     "title" => 'scenetracker_ucp_filterscenes_username',
     "template" => <div class="scenefilteroptions__items scenefilteroptions__items--filter">
                 <label for="move">Szenen mit: </label>
@@ -592,7 +589,6 @@ darüber einfügen
 ```
 
 ```
-  $templates[] = array(
     "title" => 'scenetracker_showthread_trigger',
     "template" => '<div class="scenetracker__sceneitem scenethread scene_trigger"><span class="scene_trigger__title">{$lang->scenetracker_triggeredit}</span> {$thread['scenetracker_trigger']}</div>
 ```
