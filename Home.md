@@ -28,7 +28,7 @@ Szenen können in einem Minikalender im Footer (oder Header, dann sind Änderung
 | usercp_nav_misc | nach `<tbody style="{$collapsed['usercpmisc_e']}" id="usercpmisc_e">`| `<tr><td class="trow1 smalltext"><a href="usercp.php?action=scenetracker">Szenentracker</a></td></tr>` |
 | calendar_weekrow_thismonth | nach {$day_events}| {$scene_ouput}{$birthday_ouput} |
 | search_results_threads_thread | optional einzufügen| {$sceneinfos} |
-
+| global | global nutzbar (Header z.B.) | {$counter} |
 
 ## Wichtige Änderung für Kalender  
 Patch aus dem Upload importieren und aktivieren.  
