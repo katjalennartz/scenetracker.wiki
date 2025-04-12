@@ -195,19 +195,44 @@ darüber einfügen
 ```
     "title" => 'scenetracker_popup',
     "template" => <a onclick="$('#certain{$id}').modal({ fadeDuration: 250, keepelement: true, zIndex: (typeof modal_zindex !== 'undefined' ? modal_zindex : 9999) }); return false;" style="cursor: pointer;"><i class="fas fa-cogs"></i></a>
-          <div class="modal addrela" id="certain{$id}" style="display: none; padding: 10px; margin: auto; text-align: center;">
+        <div class="modal addrela" id="certain{$id}" style="display: none; padding: 10px; margin: auto; text-align: center;">
           <form method="post" action="usercp.php?action=scenetracker">
-              {$hidden}
-              <input type="hidden" value="{$data['id']}" name="getid">
-                <select name="charakter">
-                {$users_options_bit}
-              </select><br />
-              <input type="submit" name="certainuser" />
-            </form>
-          </div>
+            {$hidden}
+            <input type="hidden" value="{$data['id']}" name="getid">
+            <label for="charakter{$id}">Index Anzeige</label>
+            <select name="charakter" id="charakter{$id}">
+              {$scenetracker_popup_select_options_index}
+            </select><br />
 
+            <label for="alert{$id}">Alert Settings</label>
+            <select name="alert" id="alert{$id}">
+              {$scenetracker_popup_select_options_alert}
+            </select><br />
+
+            <div>
+              <label for="reminder{$id}">Reminder Settings</label><br>
+              <select name="reminder">
+                <option value="1" {$rem_sel_on}>an</option>
+                <option value="0" {$rem_sel_off}>aus</option>
+              </select>
+              <input type="number" name="reminder_days" value="{$days_reminder}">
+            </div>
+            <input type="submit" name="certainuser" />
+
+          </form>
+      </div>
 ``` 
+  
+```
+    "title" => 'scenetracker_profil',
+    "template" => <option value="0" {$always_opt}>{$lang->scenetracker_alersetting_always}</option>
+    <option value="-2" {$always_always_opt}>{$lang->scenetracker_alersetting_always_always}</option>
+  <option value="-1" {$never_opt}>{$lang->scenetracker_alersetting_never}</option>
+  {$users_options_bit}
+```
 
+
+  
 ```
     "title" => 'scenetracker_profil',
     "template" => <div class="scenetracker container scenetracker_profil">
