@@ -1,4 +1,6 @@
 # Hinweis
+Ab Version 1.0.12 müssen für den Export von Szenen Bibliotheken (dompdf und phpword) eingebunden werden. Installationshinweise weiter unten. 
+
 Achtung ab der Version 1.0.10 muss das RPG Modul von Lara installiert sein.  
 [Zum Download](https://github.com/little-evil-genius/rpgstuff_modul)  
 
@@ -10,8 +12,21 @@ Die Szenen werden im Profil angezeigt und dort nach Ingame-Datum sortiert ausgeg
 
 Im UserCP kann der User sich alle Szenen anzeigen lassen und sie filtern (Bestimmter Charakter - Dran? Beides, Ja oder Nein - Geschlossen? Ja oder nein). Außerdem kann man sich die Szenen auch nach einem Spieler filtern lassen. 
 
-Szenen können in einem Minikalender im Footer (oder Header, dann sind Änderungen in den Templates nötig) oder/und im Kalender angezeigt werden. User können bestimmen, welche Szenen sie angezeigt bekommen. Die des Charakters mit dem sie online sind, die von allen eigenen Charakteren oder die von allen Charakteren des Forums. 
+Szenen können in einem Minikalender im Footer (oder Header, dann sind Änderungen in den Templates nötig) oder/und im Kalender angezeigt werden. User können bestimmen, welche Szenen sie angezeigt bekommen. Die des Charakters mit dem sie online sind, die von allen eigenen Charakteren oder die von allen Charakteren des Forums.  
 
+## Installationshinweise Bibliotheken (PDF und Word) 
+### PDF
+- auf https://github.com/dompdf/dompdf/releases gehen
+- die neuste Version suchen, hier den ersten Zip Ordner nehmen (der mit dem Viereck als Symbol!) Nur der enthält alle Dateien die ihr braucht.
+- falls noch nicht vorhanden im Hauptverzeichnis des Forums einen Ordner 'lib' erstellen
+- dort den gesamten Ordner (nach dem entpacken) 'dompfd' reinladen
+
+### Word
+- auf https://github.com/PHPOffice/PHPWord gehen und das Rep runterladen
+- entpacken und den Ordner src/PHPWord kopieren (ihr braucht nur diesen Ordner)
+- alls noch nicht vorhanden im Hauptverzeichnis des Forums einen Ordner 'lib' erstellen
+- in lib einen Ordner 'PhpOffice' erstellen
+- in PhpOffice den Ordner PHPWord einfügen
 
 ## Variablen
 
