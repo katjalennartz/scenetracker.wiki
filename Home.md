@@ -24,7 +24,7 @@ Szenen können in einem Minikalender im Footer (oder Header, dann sind Änderung
 ### Word
 - auf https://github.com/PHPOffice/PHPWord gehen und das Rep runterladen
 - entpacken und den Ordner src/PHPWord kopieren (ihr braucht nur diesen Ordner)
-- alls noch nicht vorhanden im Hauptverzeichnis des Forums einen Ordner 'lib' erstellen
+- falls noch nicht vorhanden im Hauptverzeichnis des Forums einen Ordner 'lib' erstellen
 - in lib einen Ordner 'PhpOffice' erstellen
 - in PhpOffice den Ordner PHPWord einfügen
 
